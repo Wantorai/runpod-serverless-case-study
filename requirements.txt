@@ -1,0 +1,11 @@
+# PyTorch and CUDA are supplied by the pinned base image:
+# pytorch/pytorch:2.14.1-cuda12.6-cudnn9-runtime
+# torch==2.14.1, torchvision==0.29.1, CUDA Runtime 12.6.3
+runpod==2.4.0
+spin==0.19
+diffusers==0.43.0
+transformers==5.17.0
+accelerate==1.16.0
+huggingface-hub==1.33.0
+safetensors==0.8.0
+Pillow==13.0.0

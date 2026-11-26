@@ -1,0 +1,11 @@
+{
+  "id": "example-job-id-not-real",
+  "status": "COMPLETED",
+  "output": {
+    "output": {
+      "image_base64": "<Base64-encoded PNG data omitted>",
+      "mime_type": "image/png",
+      "seed": 123
+    }
+  }
+}

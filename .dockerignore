@@ -1,0 +1,33 @@
+# Python environments and bytecode caches
+.venv/
+venv/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Git metadata
+.git/
+**/.git/
+
+# Local secrets and temporary/editor files
+.env
+.env.*
+**/.env
+**/.env.*
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
